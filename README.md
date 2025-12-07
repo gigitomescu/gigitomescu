@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi I'm George 👋
 
 <!--
 **gigitomescu/gigitomescu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Principal Software Engineer experienced in Java, Spring Boot, microservices, and enterprise systems. I work on building and maintaining performant, reliable applications.
+
+Tech: Java, Spring, Maven, Tomcat, SQL Server, Docker, Jenkins, React
